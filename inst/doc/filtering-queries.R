@@ -4,3 +4,7 @@ knitr::opts_chunk$set(
   comment = "#>"
 )
 
+## -----------------------------------------------------------------------------
+library(dtsmartr)
+dtsmartr(mtcars)
+
